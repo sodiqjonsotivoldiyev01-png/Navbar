@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+nav {
+    background-color: green;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+nav h1{
+    font-size: 30px;
+    margin-left: 70px;
+    color: white;
+}
+nav ul{
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    margin-left: 800px;
+    gap: 50px;
+}
+ul li{
+    list-style: none;
+    text-decoration: none;
+}
+ul li a{
+    text-decoration: none;
+    color: white;
+}
